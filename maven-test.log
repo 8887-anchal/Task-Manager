@@ -1,0 +1,98 @@
+13:11:57.980 [main] INFO org.springframework.test.context.support.AnnotationConfigContextLoaderUtils -- Could not detect default configuration classes for test class [com.demo.SpringBootDemoApplicationTests]: SpringBootDemoApplicationTests does not declare any static, non-private, non-final, nested classes annotated with @Configuration.
+13:11:58.168 [main] INFO org.springframework.boot.test.context.SpringBootTestContextBootstrapper -- Found @SpringBootConfiguration com.demo.SpringBootDemoApplication for test class com.demo.SpringBootDemoApplicationTests
+2026-05-14T13:11:58.981+05:30  INFO 34444 --- [           main] c.demo.SpringBootDemoApplicationTests    : Starting SpringBootDemoApplicationTests using Java 17.0.12 with PID 34444 (started by Anchal in C:\Users\Anchal\Downloads\springboot-demo-FINAL2)
+2026-05-14T13:11:58.986+05:30  INFO 34444 --- [           main] c.demo.SpringBootDemoApplicationTests    : The following 1 profile is active: "test"
+2026-05-14T13:12:02.826+05:30  INFO 34444 --- [           main] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-05-14T13:12:02.947+05:30  INFO 34444 --- [           main] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 109 ms. Found 6 JPA repository interfaces.
+2026-05-14T13:12:05.219+05:30  INFO 34444 --- [           main] o.hibernate.jpa.internal.util.LogHelper  : HHH000204: Processing PersistenceUnitInfo [name: default]
+2026-05-14T13:12:05.398+05:30  INFO 34444 --- [           main] org.hibernate.Version                    : HHH000412: Hibernate ORM core version 6.3.1.Final
+2026-05-14T13:12:05.503+05:30  INFO 34444 --- [           main] o.h.c.internal.RegionFactoryInitiator    : HHH000026: Second-level cache disabled
+2026-05-14T13:12:06.286+05:30  INFO 34444 --- [           main] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-05-14T13:12:06.375+05:30  INFO 34444 --- [           main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
+2026-05-14T13:12:06.708+05:30  INFO 34444 --- [           main] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Added connection conn0: url=jdbc:h2:mem:testdb user=SA
+2026-05-14T13:12:06.711+05:30  INFO 34444 --- [           main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Start completed.
+2026-05-14T13:12:06.751+05:30  WARN 34444 --- [           main] org.hibernate.orm.deprecation            : HHH90000025: H2Dialect does not need to be specified explicitly using 'hibernate.dialect' (remove the property setting and it will be selected by default)
+2026-05-14T13:12:09.563+05:30  INFO 34444 --- [           main] o.h.e.t.j.p.i.JtaPlatformInitiator       : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2026-05-14T13:12:09.847+05:30  INFO 34444 --- [           main] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-05-14T13:12:11.212+05:30  INFO 34444 --- [           main] o.s.d.j.r.query.QueryEnhancerFactory     : Hibernate is in classpath; If applicable, HQL parser will be used.
+2026-05-14T13:12:13.590+05:30  WARN 34444 --- [           main] JpaBaseConfiguration$JpaWebConfiguration : spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2026-05-14T13:12:14.040+05:30  INFO 34444 --- [           main] o.s.b.a.w.s.WelcomePageHandlerMapping    : Adding welcome page: class path resource [static/index.html]
+2026-05-14T13:12:15.131+05:30  INFO 34444 --- [           main] o.s.b.a.e.web.EndpointLinksResolver      : Exposing 1 endpoint(s) beneath base path '/actuator'
+2026-05-14T13:12:15.580+05:30  INFO 34444 --- [           main] o.s.s.web.DefaultSecurityFilterChain     : Will secure any request with [org.springframework.security.web.session.DisableEncodeUrlFilter@503f5382, org.springframework.security.web.context.request.async.WebAsyncManagerIntegrationFilter@5710fca8, org.springframework.security.web.context.SecurityContextHolderFilter@4289feba, org.springframework.security.web.header.HeaderWriterFilter@1b7708d9, org.springframework.security.web.authentication.logout.LogoutFilter@4ffe2ded, com.demo.security.AuthTokenFilter@654e793f, org.springframework.security.web.savedrequest.RequestCacheAwareFilter@35d9d10b, org.springframework.security.web.servletapi.SecurityContextHolderAwareRequestFilter@5c2fb167, org.springframework.security.web.authentication.AnonymousAuthenticationFilter@7e2e1179, org.springframework.security.web.session.SessionManagementFilter@10e7192, org.springframework.security.web.access.ExceptionTranslationFilter@7e41e1e4, org.springframework.security.web.access.intercept.AuthorizationFilter@1ad2e962]
+2026-05-14T13:12:17.807+05:30  INFO 34444 --- [           main] o.s.b.t.m.w.SpringBootMockServletContext : Initializing Spring TestDispatcherServlet ''
+2026-05-14T13:12:17.808+05:30  INFO 34444 --- [           main] o.s.t.web.servlet.TestDispatcherServlet  : Initializing Servlet ''
+2026-05-14T13:12:17.814+05:30  INFO 34444 --- [           main] o.s.t.web.servlet.TestDispatcherServlet  : Completed initialization in 6 ms
+2026-05-14T13:12:18.078+05:30  INFO 34444 --- [           main] c.demo.SpringBootDemoApplicationTests    : Started SpringBootDemoApplicationTests in 19.63 seconds (process running for 21.475)
+2026-05-14T13:12:18.547+05:30  INFO 34444 --- [   scheduling-1] com.demo.service.ScheduledTaskService    : [SCHEDULER] Stats ? Revenue: $null, Products: 1
+Java HotSpot(TM) 64-Bit Server VM warning: Sharing is only supported for boot loader classes because bootstrap classpath has been appended
+2026-05-14T13:12:20.254+05:30  INFO 34444 --- [           main] com.demo.aop.LoggingAspect               : [AOP PERF] ProductController.getAll() completed in 238 ms
+2026-05-14T13:12:20.650+05:30  INFO 34444 --- [           main] com.demo.aop.LoggingAspect               : [AOP PERF] CategoryController.getAll() completed in 38 ms
+2026-05-14T13:12:21.288+05:30 ERROR 34444 --- [           main] com.demo.aop.LoggingAspect               : [AOP EXCEPTION] UserService.login() threw: Bad credentials
+2026-05-14T13:12:21.292+05:30 ERROR 34444 --- [           main] com.demo.aop.LoggingAspect               : [AOP PERF] AuthController.login() failed after 347 ms
+
+MockHttpServletRequest:
+      HTTP Method = POST
+      Request URI = /api/auth/login
+       Parameters = {}
+          Headers = [Content-Type:"application/json;charset=UTF-8", Content-Length:"42"]
+             Body = {"username":"admin","password":"password"}
+    Session Attrs = {}
+
+Handler:
+             Type = com.demo.controller.AuthController
+           Method = com.demo.controller.AuthController#login(LoginRequest)
+
+Async:
+    Async started = false
+     Async result = null
+
+Resolved Exception:
+             Type = org.springframework.security.authentication.BadCredentialsException
+
+ModelAndView:
+        View name = null
+             View = null
+            Model = null
+
+FlashMap:
+       Attributes = null
+
+MockHttpServletResponse:
+           Status = 401
+    Error message = null
+          Headers = [Content-Type:"application/json", X-Content-Type-Options:"nosniff", X-XSS-Protection:"0", Cache-Control:"no-cache, no-store, max-age=0, must-revalidate", Pragma:"no-cache", Expires:"0", X-Frame-Options:"DENY"]
+     Content type = application/json
+             Body = {"status":401,"message":"Invalid credentials","details":null}
+    Forwarded URL = null
+   Redirected URL = null
+          Cookies = []
+2026-05-14T13:12:21.472+05:30 ERROR 34444 --- [           main] com.demo.aop.LoggingAspect               : [AOP EXCEPTION] UserService.login() threw: Bad credentials
+2026-05-14T13:12:21.473+05:30 ERROR 34444 --- [           main] com.demo.aop.LoggingAspect               : [AOP PERF] AuthController.login() failed after 119 ms
+2026-05-14T13:12:21.589+05:30  INFO 34444 --- [           main] com.demo.aop.LoggingAspect               : [AOP PERF] ProductController.search() completed in 36 ms
+2026-05-14T13:12:21.664+05:30  WARN 34444 --- [           main] c.demo.exception.GlobalExceptionHandler  : Validation failed: {username=must not be blank}
+[ERROR] Tests run: 9, Failures: 1, Errors: 0, Skipped: 0, Time elapsed: 23.98 s <<< FAILURE! -- in com.demo.SpringBootDemoApplicationTests
+[ERROR] com.demo.SpringBootDemoApplicationTests.loginSuccess -- Time elapsed: 0.662 s <<< FAILURE!
+java.lang.AssertionError: Status expected:<200> but was:<401>
+	at org.springframework.test.util.AssertionErrors.fail(AssertionErrors.java:59)
+	at org.springframework.test.util.AssertionErrors.assertEquals(AssertionErrors.java:122)
+	at org.springframework.test.web.servlet.result.StatusResultMatchers.lambda$matcher$9(StatusResultMatchers.java:637)
+	at org.springframework.test.web.servlet.MockMvc$1.andExpect(MockMvc.java:214)
+	at com.demo.SpringBootDemoApplicationTests.loginSuccess(SpringBootDemoApplicationTests.java:81)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:568)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1511)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1511)
+
+[ERROR] Failures: 
+[ERROR]   SpringBootDemoApplicationTests.loginSuccess:81 Status expected:<200> but was:<401>
+[ERROR] Tests run: 9, Failures: 1, Errors: 0, Skipped: 0
+[ERROR] Failed to execute goal org.apache.maven.plugins:maven-surefire-plugin:3.1.2:test (default-test) on project springboot-demo: There are test failures.
+[ERROR] 
+[ERROR] Please refer to C:\Users\Anchal\Downloads\springboot-demo-FINAL2\target\surefire-reports for the individual test results.
+[ERROR] Please refer to dump files (if any exist) [date].dump, [date]-jvmRun[N].dump and [date].dumpstream.
+[ERROR] -> [Help 1]
+[ERROR] 
+[ERROR] To see the full stack trace of the errors, re-run Maven with the -e switch.
+[ERROR] Re-run Maven using the -X switch to enable full debug logging.
+[ERROR] 
+[ERROR] For more information about the errors and possible solutions, please read the following articles:
+[ERROR] [Help 1] http://cwiki.apache.org/confluence/display/MAVEN/MojoFailureException
